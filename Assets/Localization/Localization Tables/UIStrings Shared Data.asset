@@ -43,6 +43,110 @@ MonoBehaviour:
     m_Key: options.control
     m_Metadata:
       m_Items: []
+  - m_Id: 431737506037760
+    m_Key: general.clues
+    m_Metadata:
+      m_Items: []
+  - m_Id: 432808894857216
+    m_Key: general.notifications
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433174558474240
+    m_Key: general.visual
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433205990588416
+    m_Key: general.audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433232859299840
+    m_Key: visual.daltonism
+    m_Metadata:
+      m_Items: []
+  - m_Id: 439666221187072
+    m_Key: visual.contrast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 439813088935936
+    m_Key: visual.font
+    m_Metadata:
+      m_Items: []
+  - m_Id: 440001169915904
+    m_Key: visual.motion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 440084070334464
+    m_Key: visual.axis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445205512650752
+    m_Key: audio.full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445259350736896
+    m_Key: audio.narrator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445318586892288
+    m_Key: audio.sfx
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445367945461760
+    m_Key: audio.music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445667548790784
+    m_Key: audio.options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 446678531244032
+    m_Key: audio.subtitles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 446736903372800
+    m_Key: control.remap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450461969612800
+    m_Key: control.toggle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450721945157632
+    m_Key: control.direction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451253401223168
+    m_Key: control.change
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452770271264768
+    m_Key: interaction.tap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452831017369600
+    m_Key: interaction.hold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455655298105344
+    m_Key: fontsize.small
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455697228562432
+    m_Key: fontsize.medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455739666530304
+    m_Key: fontsize.large
+    m_Metadata:
+      m_Items: []
+  - m_Id: 457933899890688
+    m_Key: menu.quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458441674915840
+    m_Key: menu.yes
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

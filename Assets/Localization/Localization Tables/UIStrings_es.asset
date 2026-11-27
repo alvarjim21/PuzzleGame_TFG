@@ -46,6 +46,110 @@ MonoBehaviour:
     m_Localized: CONTROLES
     m_Metadata:
       m_Items: []
+  - m_Id: 431737506037760
+    m_Localized: Pistas contextuales
+    m_Metadata:
+      m_Items: []
+  - m_Id: 432808894857216
+    m_Localized: "Duraci\xF3n de notificaciones"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433174558474240
+    m_Localized: Preajuste de accesibilidad visual
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433205990588416
+    m_Localized: Preajuste de accesibilidad de audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433232859299840
+    m_Localized: Filtros de daltonismo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 439666221187072
+    m_Localized: Alto contraste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 439813088935936
+    m_Localized: "Tama\xF1o de letra"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 440001169915904
+    m_Localized: Desenfoque de movimiento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 440084070334464
+    m_Localized: "Sensibilidad de c\xE1mara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445205512650752
+    m_Localized: Volumen general
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445259350736896
+    m_Localized: Voz del narrador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445318586892288
+    m_Localized: Efectos de sonido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445367945461760
+    m_Localized: "M\xFAsica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445667548790784
+    m_Localized: "M\xC1S"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 446678531244032
+    m_Localized: "Subt\xEDtulos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 446736903372800
+    m_Localized: Personalizar controles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450461969612800
+    m_Localized: "Tipo de interacci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450721945157632
+    m_Localized: Habilitar cruceta en mando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451253401223168
+    m_Localized: CAMBIAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452770271264768
+    m_Localized: Pulsar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452831017369600
+    m_Localized: Mantener
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455655298105344
+    m_Localized: "Peque\xF1o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455697228562432
+    m_Localized: Mediano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455739666530304
+    m_Localized: Grande
+    m_Metadata:
+      m_Items: []
+  - m_Id: 457933899890688
+    m_Localized: "\xBFEst\xE1s seguro de que quieres salir del juego?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458441674915840
+    m_Localized: SI
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

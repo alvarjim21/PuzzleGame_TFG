@@ -46,6 +46,110 @@ MonoBehaviour:
     m_Localized: CONTROLS
     m_Metadata:
       m_Items: []
+  - m_Id: 431737506037760
+    m_Localized: Contextual Clues
+    m_Metadata:
+      m_Items: []
+  - m_Id: 432808894857216
+    m_Localized: Notification Duration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433174558474240
+    m_Localized: Visual Accessibility Preset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433205990588416
+    m_Localized: Audio Accessibility Preset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 433232859299840
+    m_Localized: Color Blindness Filter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 439666221187072
+    m_Localized: High Contrast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 439813088935936
+    m_Localized: Font Size
+    m_Metadata:
+      m_Items: []
+  - m_Id: 440001169915904
+    m_Localized: Motion Blur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 440084070334464
+    m_Localized: Camera Sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445205512650752
+    m_Localized: General Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445259350736896
+    m_Localized: Narrator Voice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445318586892288
+    m_Localized: SFX Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445367945461760
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445667548790784
+    m_Localized: MORE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 446678531244032
+    m_Localized: Subtitles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 446736903372800
+    m_Localized: Customize Controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450461969612800
+    m_Localized: Interaction Type
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450721945157632
+    m_Localized: Enable D-Pad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451253401223168
+    m_Localized: CHANGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452770271264768
+    m_Localized: Tap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452831017369600
+    m_Localized: Hold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455655298105344
+    m_Localized: Small
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455697228562432
+    m_Localized: Medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 455739666530304
+    m_Localized: Large
+    m_Metadata:
+      m_Items: []
+  - m_Id: 457933899890688
+    m_Localized: Are you sure you want to quit the game?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458441674915840
+    m_Localized: YES
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
