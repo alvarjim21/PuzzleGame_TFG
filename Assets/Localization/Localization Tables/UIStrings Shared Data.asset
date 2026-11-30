@@ -147,6 +147,22 @@ MonoBehaviour:
     m_Key: menu.yes
     m_Metadata:
       m_Items: []
+  - m_Id: 1545771991105536
+    m_Key: pause.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1545846855237632
+    m_Key: pause.restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1545962253123584
+    m_Key: pause.mainmenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1546482929827840
+    m_Key: pause.title
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

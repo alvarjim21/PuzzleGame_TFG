@@ -150,6 +150,22 @@ MonoBehaviour:
     m_Localized: YES
     m_Metadata:
       m_Items: []
+  - m_Id: 1545771991105536
+    m_Localized: RESUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1545846855237632
+    m_Localized: RESTART PUZZLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1545962253123584
+    m_Localized: MAIN MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1546482929827840
+    m_Localized: PAUSE
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

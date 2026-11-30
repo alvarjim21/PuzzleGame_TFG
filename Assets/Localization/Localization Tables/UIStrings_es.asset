@@ -150,6 +150,22 @@ MonoBehaviour:
     m_Localized: SI
     m_Metadata:
       m_Items: []
+  - m_Id: 1545771991105536
+    m_Localized: CONTINUAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1545846855237632
+    m_Localized: REINICIAR PUZLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1545962253123584
+    m_Localized: "MEN\xDA PRINCIPAL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1546482929827840
+    m_Localized: PAUSA
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
