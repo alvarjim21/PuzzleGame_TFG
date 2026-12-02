@@ -51,7 +51,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 432808894857216
-    m_Localized: "Duraci\xF3n de notificaciones"
+    m_Localized: Notificaciones con tiempo
     m_Metadata:
       m_Items: []
   - m_Id: 433174558474240
@@ -164,6 +164,26 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 1546482929827840
     m_Localized: PAUSA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1872288377929728
+    m_Localized: "Espa\xF1ol"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1872185843974144
+    m_Localized: "Ingl\xE9s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1872446935203840
+    m_Localized: Idioma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1873759081267200
+    m_Localized: Sonidos agudos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1874164087455744
+    m_Localized: "Campo de visi\xF3n (FOV)"
     m_Metadata:
       m_Items: []
   references:

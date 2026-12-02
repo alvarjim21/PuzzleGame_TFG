@@ -163,6 +163,26 @@ MonoBehaviour:
     m_Key: pause.title
     m_Metadata:
       m_Items: []
+  - m_Id: 1872185843974144
+    m_Key: language.english
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1872288377929728
+    m_Key: language.spanish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1872446935203840
+    m_Key: general.language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1873759081267200
+    m_Key: audio.highpitched
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1874164087455744
+    m_Key: visual.fov
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
