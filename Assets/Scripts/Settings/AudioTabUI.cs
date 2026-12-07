@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 public class AudioTabUI : MonoBehaviour
 {
-    // Referencias a los sliders
+    // Referencias a la UI
     [SerializeField] private Slider masterSlider;
     [SerializeField] private Slider musicSlider;
     [SerializeField] private Slider sfxSlider;

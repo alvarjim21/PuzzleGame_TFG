@@ -1,6 +1,8 @@
 using UnityEngine;
 using System;
 using UnityEngine.Audio;
+using UnityEngine.Localization.Settings;
+using System.Collections;
 
 public class SettingsManager : MonoBehaviour
 {
@@ -30,9 +32,13 @@ public class SettingsManager : MonoBehaviour
         Load();
     }
 
-    private void Start()
+    private IEnumerator Start()
     {
+        if (Instance != this) yield break;
+
         ApplyAudio();
+        yield return LocalizationSettings.InitializationOperation;
+        ApplyLanguage();
     }
 
 
@@ -47,14 +53,14 @@ public class SettingsManager : MonoBehaviour
         if (PlayerPrefs.HasKey("settings"))
         {
             JsonUtility.FromJsonOverwrite(PlayerPrefs.GetString("settings"), Data);
-        }
-        ApplyAudio();
+        }       
         OnChanged?.Invoke();
     }
 
     public void NotifyChanges()
     {
         ApplyAudio();
+        ApplyLanguage();
         Save();
         OnChanged?.Invoke();
     }
@@ -65,6 +71,18 @@ public class SettingsManager : MonoBehaviour
         SetMixer("SFXVolume", Data.sfxVolume);
         SetMixer("MusicVolume", Data.musicVolume);
         SetMixer("NarratorVolume", Data.narratorVolume);
+    }
+
+    public void ApplyLanguage()
+    {
+        UnityEngine.Localization.Locale local = LocalizationSettings.AvailableLocales.GetLocale(Data.language);
+        if(local != null)
+        {
+            if(LocalizationSettings.SelectedLocale != local)
+            {
+                LocalizationSettings.SelectedLocale = local;
+            }
+        }
     }
 
     void SetMixer(string name, float dataValue)

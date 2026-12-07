@@ -657,7 +657,7 @@ GameObject:
   - component: {fileID: 5357859311853465915}
   - component: {fileID: 3675903433968853472}
   m_Layer: 5
-  m_Name: CluesToggle
+  m_Name: HintsToggle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -730,7 +730,19 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 145612840900312203}
+        m_TargetAssemblyTypeName: GeneralTabUI, Assembly-CSharp
+        m_MethodName: SetHintsOn
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 1
 --- !u!1 &389855728037839308
 GameObject:
@@ -931,7 +943,7 @@ GameObject:
   - component: {fileID: 851328827659068553}
   - component: {fileID: 1892799790386835868}
   m_Layer: 5
-  m_Name: CluesText
+  m_Name: HintsText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2121,7 +2133,19 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 145612840900312203}
+        m_TargetAssemblyTypeName: GeneralTabUI, Assembly-CSharp
+        m_MethodName: SetNotificationsOn
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 1
 --- !u!1 &1101140018756255482
 GameObject:
@@ -11110,7 +11134,6 @@ GameObject:
   - component: {fileID: 5907715307814143248}
   - component: {fileID: 419628314021651942}
   - component: {fileID: 4639844781105383911}
-  - component: {fileID: 5039753980196870918}
   m_Layer: 5
   m_Name: LanguageSelector
   m_TagString: Untagged
@@ -11229,7 +11252,7 @@ MonoBehaviour:
   m_MultiSelect: 0
   m_Options:
     m_Options:
-    - m_Text: Spanish
+    - m_Text: "Espa\xF1ol"
       m_Image: {fileID: 0}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
     - m_Text: English
@@ -11237,72 +11260,20 @@ MonoBehaviour:
       m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
-  m_AlphaFadeSpeed: 0.15
---- !u!114 &5039753980196870918
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5974000616718357297}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 83e103e6be80f12429bde4480d7421a1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_ListReference:
-    rid: 996088895124537418
-  m_UpdateList:
-    m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4639844781105383911}
-        m_TargetAssemblyTypeName: TMPro.TMP_Dropdown, Unity.TextMeshPro
-        m_MethodName: ClearOptions
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-      - m_Target: {fileID: 4639844781105383911}
-        m_TargetAssemblyTypeName: TMPro.TMP_Dropdown, Unity.TextMeshPro
-        m_MethodName: AddOptions
+      - m_Target: {fileID: 145612840900312203}
+        m_TargetAssemblyTypeName: GeneralTabUI, Assembly-CSharp
+        m_MethodName: SetLanguage
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds:
-    - rid: 996088895124537418
-      type: {class: LocalizedStringGroup, ns: UnityEngine.Localization, asm: Unity.Localization}
-      data:
-        m_Strings:
-        - m_TableReference:
-            m_TableCollectionName: GUID:be5baef677f42244880c24f51b7a69eb
-          m_TableEntryReference:
-            m_KeyId: 1872288377929728
-            m_Key: 
-          m_FallbackState: 0
-          m_WaitForCompletion: 0
-          m_LocalVariables: []
-        - m_TableReference:
-            m_TableCollectionName: GUID:be5baef677f42244880c24f51b7a69eb
-          m_TableEntryReference:
-            m_KeyId: 1872185843974144
-            m_Key: 
-          m_FallbackState: 0
-          m_WaitForCompletion: 0
-          m_LocalVariables: []
+        m_CallState: 2
+  m_AlphaFadeSpeed: 0.15
 --- !u!1 &6026426395558238124
 GameObject:
   m_ObjectHideFlags: 0
@@ -13183,6 +13154,7 @@ GameObject:
   - component: {fileID: 7300725104997650185}
   - component: {fileID: 3538913618390760102}
   - component: {fileID: 8417337924908821674}
+  - component: {fileID: 145612840900312203}
   m_Layer: 5
   m_Name: OptionsMenu
   m_TagString: Untagged
@@ -13246,6 +13218,23 @@ MonoBehaviour:
   narratorSlider: {fileID: 4739099261783830065}
   subtitleToggle: {fileID: 8355890799969620547}
   highPitchToggle: {fileID: 2067124789403246585}
+--- !u!114 &145612840900312203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6976340029939774823}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f1aa5c6a5901e64d891dc822201b2bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hintsToggle: {fileID: 3675903433968853472}
+  notificationsToggle: {fileID: 4064746729087192832}
+  visualPresetToggle: {fileID: 1201179549730117743}
+  audioPresetToggle: {fileID: 1093746616012109750}
+  languageDropdown: {fileID: 4639844781105383911}
 --- !u!1 &7013177243225888449
 GameObject:
   m_ObjectHideFlags: 0
@@ -17069,7 +17058,19 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 145612840900312203}
+        m_TargetAssemblyTypeName: GeneralTabUI, Assembly-CSharp
+        m_MethodName: SetAudioPresetOn
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 1
 --- !u!1 &9026932802319785971
 GameObject:
@@ -17407,5 +17408,17 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 145612840900312203}
+        m_TargetAssemblyTypeName: GeneralTabUI, Assembly-CSharp
+        m_MethodName: SetVisualPresetOn
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 1
