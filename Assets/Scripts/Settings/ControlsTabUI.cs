@@ -52,7 +52,7 @@ public class ControlsTabUI : MonoBehaviour
         Manager.NotifyChanges();
     }
 
-    public void OnOptionsUpdate(List<string> interaction)
+    public void OnOptionsUpdate(List<string> list)
     {
         Refresh();
     }

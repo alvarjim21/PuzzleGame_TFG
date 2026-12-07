@@ -6160,7 +6160,19 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 6041463696548858456}
+        m_TargetAssemblyTypeName: VisualTabUI, Assembly-CSharp
+        m_MethodName: SetHighContrastOn
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 1
 --- !u!1 &3826043451058726431
 GameObject:
@@ -8265,7 +8277,19 @@ MonoBehaviour:
       m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 6041463696548858456}
+        m_TargetAssemblyTypeName: VisualTabUI, Assembly-CSharp
+        m_MethodName: SetDaltonismType
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_AlphaFadeSpeed: 0.15
 --- !u!1 &4721565666111955397
 GameObject:
@@ -8915,7 +8939,19 @@ MonoBehaviour:
       m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 6041463696548858456}
+        m_TargetAssemblyTypeName: VisualTabUI, Assembly-CSharp
+        m_MethodName: SetFontSize
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_AlphaFadeSpeed: 0.15
 --- !u!114 &3604989825451525021
 MonoBehaviour:
@@ -8958,6 +8994,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 1
+      - m_Target: {fileID: 6041463696548858456}
+        m_TargetAssemblyTypeName: VisualTabUI, Assembly-CSharp
+        m_MethodName: OnOptionsUpdate
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   references:
     version: 2
     RefIds:
@@ -9331,7 +9379,19 @@ MonoBehaviour:
   m_Value: 0
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 6041463696548858456}
+        m_TargetAssemblyTypeName: VisualTabUI, Assembly-CSharp
+        m_MethodName: SetSensitibity
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &5047829953136818588
 GameObject:
   m_ObjectHideFlags: 0
@@ -12384,7 +12444,19 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 6041463696548858456}
+        m_TargetAssemblyTypeName: VisualTabUI, Assembly-CSharp
+        m_MethodName: SetMotionBlurOn
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 1
 --- !u!1 &6716187005374600427
 GameObject:
@@ -13180,6 +13252,7 @@ GameObject:
   - component: {fileID: 8417337924908821674}
   - component: {fileID: 145612840900312203}
   - component: {fileID: 5175973146806459507}
+  - component: {fileID: 6041463696548858456}
   m_Layer: 5
   m_Name: OptionsMenu
   m_TagString: Untagged
@@ -13274,6 +13347,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   interactionDropdown: {fileID: 5833517982264605244}
   dpadToggle: {fileID: 1195759373585963918}
+--- !u!114 &6041463696548858456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6976340029939774823}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0789a58cb0b60a54bb61c24f1ca99566, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  daltonismDropdown: {fileID: 1991433396365308014}
+  contrastToggle: {fileID: 9003498388390849620}
+  fontSizeDropdown: {fileID: 8941311279250763220}
+  motionBlurToggle: {fileID: 402672456234067137}
+  sensitivitySlider: {fileID: 8005359974849852446}
+  fovSlider: {fileID: 4785159118129129544}
 --- !u!1 &7013177243225888449
 GameObject:
   m_ObjectHideFlags: 0
