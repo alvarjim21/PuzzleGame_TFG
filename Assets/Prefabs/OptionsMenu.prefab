@@ -10478,7 +10478,19 @@ MonoBehaviour:
       m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5175973146806459507}
+        m_TargetAssemblyTypeName: ControlsTabUI, Assembly-CSharp
+        m_MethodName: SetInteractionType
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_AlphaFadeSpeed: 0.15
 --- !u!114 &7166828383405639791
 MonoBehaviour:
@@ -10521,6 +10533,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 1
+      - m_Target: {fileID: 5175973146806459507}
+        m_TargetAssemblyTypeName: ControlsTabUI, Assembly-CSharp
+        m_MethodName: OnOptionsUpdate
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   references:
     version: 2
     RefIds:
@@ -13155,6 +13179,7 @@ GameObject:
   - component: {fileID: 3538913618390760102}
   - component: {fileID: 8417337924908821674}
   - component: {fileID: 145612840900312203}
+  - component: {fileID: 5175973146806459507}
   m_Layer: 5
   m_Name: OptionsMenu
   m_TagString: Untagged
@@ -13235,6 +13260,20 @@ MonoBehaviour:
   visualPresetToggle: {fileID: 1201179549730117743}
   audioPresetToggle: {fileID: 1093746616012109750}
   languageDropdown: {fileID: 4639844781105383911}
+--- !u!114 &5175973146806459507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6976340029939774823}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab910f378fbacd4f9fd52f2feb3653f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  interactionDropdown: {fileID: 5833517982264605244}
+  dpadToggle: {fileID: 1195759373585963918}
 --- !u!1 &7013177243225888449
 GameObject:
   m_ObjectHideFlags: 0
@@ -14228,7 +14267,19 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5175973146806459507}
+        m_TargetAssemblyTypeName: ControlsTabUI, Assembly-CSharp
+        m_MethodName: SetDpadOn
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 1
 --- !u!1 &7400898802776603979
 GameObject:

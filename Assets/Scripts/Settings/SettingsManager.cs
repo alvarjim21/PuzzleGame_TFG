@@ -1,6 +1,7 @@
 using UnityEngine;
 using System;
 using UnityEngine.Audio;
+using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 using System.Collections;
 
@@ -75,7 +76,7 @@ public class SettingsManager : MonoBehaviour
 
     public void ApplyLanguage()
     {
-        UnityEngine.Localization.Locale local = LocalizationSettings.AvailableLocales.GetLocale(Data.language);
+        Locale local = LocalizationSettings.AvailableLocales.GetLocale(Data.language);
         if(local != null)
         {
             if(LocalizationSettings.SelectedLocale != local)
