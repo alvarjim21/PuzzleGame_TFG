@@ -13,7 +13,6 @@ MonoBehaviour:
   m_Name: Localization Settings
   m_EditorClassIdentifier: 
   m_StartupSelectors:
-  - rid: 996088866058797322
   - rid: 996088866058797297
   - rid: 996088866058797298
   - rid: 996088866058797299
@@ -206,7 +205,3 @@ MonoBehaviour:
         - default
         - d
         - 
-    - rid: 996088866058797322
-      type: {class: PlayerPrefLocaleSelector, ns: UnityEngine.Localization.Settings, asm: Unity.Localization}
-      data:
-        m_PlayerPreferenceKey: selected-locale
