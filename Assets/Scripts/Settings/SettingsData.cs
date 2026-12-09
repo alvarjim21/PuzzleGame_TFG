@@ -20,7 +20,7 @@ public class SettingsData
     public const int def_fontSize = 1; // Mediano
     public const bool def_motionBlur = true;
     public const float def_cameraSens = 1f;
-    public const int def_fov = 40; 
+    public const float def_fov = 40; 
     public const float def_masterVolume = 0.7f; // Comienza en 0.7 para que la música al inicio no duela en caso de estar muy alta
     public const float def_musicVolume = 0.7f;
     public const float def_sfxVolume = 0.7f;
@@ -43,7 +43,7 @@ public class SettingsData
     public int fontSize; // 0 = PEQUEÑO, 1 = MEDIANO, 2 = GRANDE
     public bool motionBlur;
     public float cameraSens; // El valor se multiplica por RotationSpeed en FirstPersonController (StarterAssets). Conviene no dejarlo nunca en menos de 0.3 y que no aumente de 2.5 el resultado de esta multiplicación para evitar giros muy lentos o mareos.
-    public int fov; // El FOV podrá cambiar entre 30 y 100 y se aplica directamente en Cinemachine.
+    public float fov; // El FOV podrá cambiar entre 30 y 100 y se aplica directamente en Cinemachine.
 
     // Variables de audio
     public float masterVolume;

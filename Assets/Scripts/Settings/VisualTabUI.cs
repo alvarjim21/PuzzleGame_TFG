@@ -71,13 +71,13 @@ public class VisualTabUI : MonoBehaviour
         Manager.NotifyChanges();
     }
 
-    public void SetSensitibity(float value)
+    public void SetSensitivity(float value)
     {
         Data.cameraSens = value;
         Manager.NotifyChanges();
     }
 
-    public void SetFOV(int value)
+    public void SetFOV(float value)
     {
         Data.fov = value;
         Manager.NotifyChanges();
