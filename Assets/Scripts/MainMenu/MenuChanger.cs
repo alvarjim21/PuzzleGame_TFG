@@ -16,6 +16,12 @@ public class MenuChanger : MonoBehaviour
 
     [SerializeField] private SettingsChanger settingsChanger;
 
+    private void Start()
+    {
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+    }
+
     // Función para cambiar de escena
     public void ChangeToGameScene()
     {

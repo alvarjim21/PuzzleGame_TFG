@@ -27,6 +27,8 @@ public class PauseManager : MonoBehaviour
     {
         starterAssetsInputs = FindFirstObjectByType<StarterAssetsInputs>();
         firstPersonController = FindFirstObjectByType<FirstPersonController>();
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 
     private void Update()
