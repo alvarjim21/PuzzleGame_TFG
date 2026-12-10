@@ -72,6 +72,7 @@ public class SettingsManager : MonoBehaviour
         SetMixer("SFXVolume", Data.sfxVolume);
         SetMixer("MusicVolume", Data.musicVolume);
         SetMixer("NarratorVolume", Data.narratorVolume);
+        mixer.SetFloat("SFXPitch", Data.highPitch ? 1f : 0.4f);
     }
 
     public void ApplyLanguage()

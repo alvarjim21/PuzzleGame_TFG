@@ -85,6 +85,8 @@ AudioMixerController:
     name: NarratorVolume
   - guid: 9ec9eb3e5c94dc54e8bb152f92599d17
     name: SFXVolume
+  - guid: 2cd5c6fe0bc4b2748a97459a44c48f61
+    name: SFXPitch
   m_AudioMixerGroupViews:
   - guids:
     - b782ae408ed25c244b893663559277f8
