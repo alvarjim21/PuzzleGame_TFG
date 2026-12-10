@@ -14,7 +14,6 @@ public class SettingsData
     public const bool def_notifications = true;
     public const bool def_visualPreset = false;
     public const bool def_audioPreset = false;
-    public const string def_language = "es";
     public const int def_daltonism = 0; // No
     public const bool def_highContrast = false;
     public const int def_fontSize = 1; // Mediano
@@ -69,7 +68,6 @@ public class SettingsData
         notifications = def_notifications;
         visualPreset = def_visualPreset;
         audioPreset = def_audioPreset;
-        language = def_language;
     }
 
     public void ResetVisual()

@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 
 public class VisualTabUI : MonoBehaviour
 {

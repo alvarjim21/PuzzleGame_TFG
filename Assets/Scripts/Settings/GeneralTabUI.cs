@@ -10,6 +10,8 @@ public class GeneralTabUI : MonoBehaviour
     [SerializeField] private Toggle visualPresetToggle;
     [SerializeField] private Toggle audioPresetToggle;
     [SerializeField] private TMP_Dropdown languageDropdown;
+    [SerializeField] private Button resetButton;
+    [SerializeField] private GameObject resetPanel;
 
     // Datos de los ajustes
     private SettingsData Data => SettingsManager.Instance.Data;
@@ -34,7 +36,7 @@ public class GeneralTabUI : MonoBehaviour
         notificationsToggle.SetIsOnWithoutNotify(Data.notifications);
         visualPresetToggle.SetIsOnWithoutNotify(Data.visualPreset);
         audioPresetToggle.SetIsOnWithoutNotify(Data.audioPreset);
-        languageDropdown.SetValueWithoutNotify(System.Array.IndexOf(languageCodes, Data.language));
+        languageDropdown.SetValueWithoutNotify(System.Array.IndexOf(languageCodes, Data.language));              
     }
     
     public void SetHintsOn(bool value)
@@ -64,6 +66,23 @@ public class GeneralTabUI : MonoBehaviour
     public void SetLanguage(int index)
     {
         Data.language = languageCodes[index];        
+        Manager.NotifyChanges();
+    }
+
+    public void EnterResetting()
+    {
+        resetPanel.SetActive(true);
+    }
+
+    public void ExitResetting()
+    {
+        resetPanel.SetActive(false);
+    }
+
+    public void ResetEverything()
+    {
+        Data.ResetAll();
+        ExitResetting();
         Manager.NotifyChanges();
     }
 }

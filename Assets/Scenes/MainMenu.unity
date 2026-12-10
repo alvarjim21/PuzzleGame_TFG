@@ -3677,7 +3677,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_FirstSelected: {fileID: 0}
+  m_FirstSelected: {fileID: 1721114659}
   m_sendNavigationEvents: 1
   m_DragThreshold: 10
 --- !u!4 &1406039861
@@ -5235,9 +5235,33 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 2051862430}
+    - target: {fileID: 3378537770907918124, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3420275316553688553, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771373215754361706, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5274316517548857960, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394915986411171104, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6976340029939774823, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
       propertyPath: m_Name
       value: OptionsMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 6976340029939774823, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7300725104997650185, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
       propertyPath: m_Pivot.x
@@ -5317,6 +5341,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7300725104997650185, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7513066563835600861, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7683202366055135483, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8608503472108731876, guid: a254df8352a174f4bb8da1fde355293b, type: 3}
+      propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

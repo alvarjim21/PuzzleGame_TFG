@@ -186,6 +186,15 @@ MonoBehaviour:
     m_Localized: "Campo de visi\xF3n (FOV)"
     m_Metadata:
       m_Items: []
+  - m_Id: 5141132575965184
+    m_Localized: PREDETERMINADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5145325239992320
+    m_Localized: "\xBFEst\xE1s seguro de que quieres actualizar a todos los valores
+      por defecto?"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
