@@ -55,11 +55,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 433174558474240
-    m_Localized: Preajuste de accesibilidad visual
+    m_Localized: Preajuste accesibilidad visual
     m_Metadata:
       m_Items: []
   - m_Id: 433205990588416
-    m_Localized: Preajuste de accesibilidad de audio
+    m_Localized: Preajuste accesibilidad audio
     m_Metadata:
       m_Items: []
   - m_Id: 433232859299840
@@ -184,6 +184,15 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 1874164087455744
     m_Localized: "Campo de visi\xF3n (FOV)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5141132575965184
+    m_Localized: PREDETERMINADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5145325239992320
+    m_Localized: "\xBFEst\xE1s seguro de que quieres actualizar a todos los valores
+      por defecto?"
     m_Metadata:
       m_Items: []
   references:

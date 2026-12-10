@@ -186,6 +186,14 @@ MonoBehaviour:
     m_Localized: Field Of View (FOV)
     m_Metadata:
       m_Items: []
+  - m_Id: 5141132575965184
+    m_Localized: DEFAULT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5145325239992320
+    m_Localized: Are you sure you want to change everything back to the default values?
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

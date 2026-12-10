@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 
 public class VisualTabUI : MonoBehaviour
 {
@@ -71,13 +72,13 @@ public class VisualTabUI : MonoBehaviour
         Manager.NotifyChanges();
     }
 
-    public void SetSensitibity(float value)
+    public void SetSensitivity(float value)
     {
         Data.cameraSens = value;
         Manager.NotifyChanges();
     }
 
-    public void SetFOV(int value)
+    public void SetFOV(float value)
     {
         Data.fov = value;
         Manager.NotifyChanges();

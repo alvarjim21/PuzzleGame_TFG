@@ -1,7 +1,5 @@
-using UnityEditor.SearchService;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
 
 public class MenuChanger : MonoBehaviour
 {
@@ -15,6 +13,13 @@ public class MenuChanger : MonoBehaviour
     [SerializeField] private GameObject exitPanelPrefab;
 
     [SerializeField] private SettingsChanger settingsChanger;
+
+    private void Start()
+    {
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        Time.timeScale = 1f;
+    }
 
     // Función para cambiar de escena
     public void ChangeToGameScene()
