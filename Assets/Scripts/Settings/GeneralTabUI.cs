@@ -53,13 +53,13 @@ public class GeneralTabUI : MonoBehaviour
 
     public void SetVisualPresetOn(bool value)
     {
-        Data.visualPreset = value;
+        Data.SetVisualPreset(value);
         Manager.NotifyChanges();
     }
 
     public void SetAudioPresetOn(bool value)
     {
-        Data.audioPreset = value;
+        Data.SetAudioPreset(value);
         Manager.NotifyChanges();
     }
 

@@ -107,4 +107,9 @@ public class PauseManager : MonoBehaviour
     {
         SceneManager.LoadScene("MainMenu");
     }
+
+    public bool IsPaused()
+    {
+        return isPaused;
+    }
 }

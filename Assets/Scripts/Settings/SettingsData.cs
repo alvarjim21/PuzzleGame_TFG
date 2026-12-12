@@ -62,7 +62,7 @@ public class SettingsData
         ResetAll();
     }
 
-    public void ResetGeneral()
+    private void ResetGeneral()
     {
         hints = def_hints;
         notifications = def_notifications;
@@ -70,7 +70,7 @@ public class SettingsData
         audioPreset = def_audioPreset;
     }
 
-    public void ResetVisual()
+    private void ResetVisual()
     {
         daltonism = def_daltonism;
         highContrast = def_highContrast;
@@ -81,7 +81,7 @@ public class SettingsData
         visualPreset = def_visualPreset;
     }
 
-    public void ResetAudio()
+    private void ResetAudio()
     {
         masterVolume = def_masterVolume;
         musicVolume = def_musicVolume;
@@ -92,7 +92,7 @@ public class SettingsData
         audioPreset = def_audioPreset;
     }
 
-    public void ResetControls()
+    private void ResetControls()
     {
         interactionType = def_interactionType;
         dpad = def_dpad;
@@ -104,5 +104,41 @@ public class SettingsData
         ResetGeneral();
         ResetVisual();
         ResetControls();
+    }
+
+    public void SetVisualPreset(bool toggle)
+    {
+        visualPreset = toggle;
+
+        if(visualPreset)
+        {
+            highContrast = true;
+            fontSize = 2;
+            motionBlur = false;
+        }
+        else
+        {
+            highContrast = def_highContrast;
+            fontSize = def_fontSize;
+            motionBlur = def_motionBlur;
+        }
+        
+    }
+
+    public void SetAudioPreset(bool toggle)
+    {
+        audioPreset = toggle;
+
+        if (audioPreset)
+        {
+            subtitles = true;
+            highPitch = false;
+        }
+        else
+        {
+            subtitles = def_subtitles;
+            highPitch = def_highPitch;
+        }
+
     }
 }
