@@ -16,6 +16,8 @@ public class Lever : InteractableObject
 
     // Evento para la puerta
     public UnityEvent OnActivated;
+    public UnityEvent OnDeactivated;
+
 
     private void Awake()
     {
@@ -35,10 +37,12 @@ public class Lever : InteractableObject
         if(isOn)
         {
             SetAngle(onAngle);
+            OnActivated?.Invoke();
         } 
         else 
         {
             SetAngle(offAngle);
+            OnDeactivated?.Invoke();
         }
 
             Debug.Log("La palanca está en " + isOn);
@@ -46,8 +50,7 @@ public class Lever : InteractableObject
         if(source != null)
         {
             source.Play();
-        }
-        OnActivated?.Invoke();
+        }        
     }
 
     private void SetAngle(float angle)
