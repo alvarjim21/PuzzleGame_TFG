@@ -15,6 +15,11 @@ public class PressurePlate : MonoBehaviour
     // Estado de la placa
     public bool IsPressed { get; private set; }
 
+    // Sonidos de activación y desactivación
+    [SerializeField] private AudioSource source;
+    [SerializeField] private AudioClip clipActivated;
+    [SerializeField] private AudioClip clipDeactivated;
+
     private void FixedUpdate()
     {
         // Eliminar colliders destruidos o desactivados
@@ -57,13 +62,16 @@ public class PressurePlate : MonoBehaviour
         IsPressed = newState;
 
         if (IsPressed)
-        {
-            Debug.Log("Ejecutando evento onPressed");
+        {            
+            source.clip = clipActivated;
+            source.Play();
             onPressed?.Invoke();
             Debug.Log("Placa pulsada");
         }
         else
         {
+            source.clip = clipDeactivated;
+            source.Play();
             onReleased?.Invoke();
             Debug.Log("Placa liberada");
         }

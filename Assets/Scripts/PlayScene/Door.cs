@@ -5,8 +5,6 @@ public class Door : MonoBehaviour
     // Referencia a la entrada de la puerta
     [SerializeField] private GameObject entrance;
 
-    [SerializeField] private bool debugDoor;
-
     // Estado de la puerta
     public bool isOpen {  get; private set; }
 
@@ -23,8 +21,6 @@ public class Door : MonoBehaviour
 
         Debug.Log("Door.Open() ejecutado");        
 
-        debugDoor = true;
-
         Debug.Log("Desactivando: " + entrance.name);
 
         entrance.SetActive(false);
@@ -37,8 +33,6 @@ public class Door : MonoBehaviour
             return;
 
         Debug.Log("Door.Close() ejecutado");
-
-        debugDoor = false;
 
         Debug.Log("Activando: " + entrance.name);
 
