@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Notes_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: fd26aaa853efaa040bb119585cda301a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 140214468608
+    m_Localized: Everything starts with the basics. Before I knew which way to go,
+      I was taught how to stand on my own two feet. I remember those afternoons at
+      home, listening to the sound of the console turning on for the very first time.
+      Without that first step, none of my doors would have ever opened.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 153606881280
+    m_Localized: Sometimes life asks you to look up and take a leap, even when you're
+      afraid of heights or when a bad fall could leave you hurt. I used to think
+      that moving forward meant never falling, but every stumble lays the foundation
+      for a new step that takes you higher.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172779044864
+    m_Localized: Some people come into your life like a light in the middle of a
+      dark hallway. When you feel like your path has no end in sight, they help you
+      keep moving forward until you find yourself again. All it takes is for them
+      to like your hoodie to form a wonderful bond. Thank you for teaching me not
+      to give up, my friend.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185710084096
+    m_Localized: True friendship is a melody that stays with you as the years go
+      by. Memories always remain within you, and even when you forget them, there
+      will always be some little detail that brings them back. Moments don't disappear
+      when the game ends; they remain as clues to help you keep moving forward.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197483495424
+    m_Localized: 'Some bonds break because of our own mistakes, because of wrong
+      decisions that leave the pieces scattered across the floor. For a long time,
+      I tried to force them back together, hoping they would fit just like they used
+      to, until I understood that forgiveness begins with accepting the pain. I want
+      you to know that my promise remains unchanged: to become a better person than
+      the one I was when I was with you.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 210519392256
+    m_Localized: At first, you thought this place was a test meant to trap you, but
+      it changed into something that would show you who you really are and remind
+      you of the people who help you move forward. Forgive quickly, be grateful for
+      a long time, love from your heart, and never let anything stop you from smiling.
+      Distant promises aren't meant to tie us to the past, but to light the way towards
+      our future. The future is uncertain, but full of promise.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

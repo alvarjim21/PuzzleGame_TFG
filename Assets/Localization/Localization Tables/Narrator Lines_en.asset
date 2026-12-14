@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Narrator Lines_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 86a835a1e3f9bb54b8c18e512c7c77a0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 509137059840
+    m_Localized: Hello! How are you feeling today? I see you've finally fallen asleep.
+      and I like that. Welcome to your oniric world, I know this isn't your first
+      time here, but I also know that you've never dreamed of anything like this.
+      Today, at this magical friday night, I've created a sort of escape room to
+      keep you entertained while you're still in bed. Fun, isn't it?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8194555904
+    m_Localized: 'I''ve prepared a series of puzzles for you. They''re not difficult,
+      but I think they''re pretty fun. Let''s start with a simple one: a cube, a
+      platform, and a door. Let''s see how you solve it. To interact with the world,
+      you can use the Interact button assigned in your controls.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131712614400
+    m_Localized: 'Well done! See? Having fun while you''re asleep isn''t complicated
+      at all! You''ve completed the first puzzle: if you stand on the platform, the
+      door will open, and if you drop the cube, the door will open too. All you had
+      to do was place the cube on the platform... And that''s exactly what you did,
+      of course. Congratulations!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 168047869952
+    m_Localized: Okay, let's continue to the next puzzle. Do you see those platforms
+      up ahead? There's a door too. Maybe you need to climb those platforms to find
+      something you can activate to open that door. Come on, I believe in you! To
+      jump, you can use the Jump button assigned in your controls.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 180643364864
+    m_Localized: Nice! You've completed this puzzle. I guess that climb some platforms
+      to activate a lever was too easy for you. Don't worry, I want you to enjoy
+      these puzzles, but I also want some of them to be a bit of a challenge.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192655851520
+    m_Localized: Let's make the things a little more challenging. How good are you
+      at finding your way around and remembering paths? I've prepared to you a maze,
+      but don't worry, this maze will guid you towards the exit using the brightness
+      of the light bulbs and the sound of the bells. The lights will stay on all
+      times, but the bells will ring every 10 seconds. The brighter the light of
+      the light bulbs and the louder the bells ring, the closer you'll be to the
+      exit. Good luck!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 240206675968
+    m_Localized: How wonderful! You managed to find your way out of the maze. At
+      this rate, you're going to have start calling me a really kind person and everything,
+      huh? I try to do thing right, in my own way, but I always mean well.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 286125916160
+    m_Localized: 'Let''s raise the difficulty a little, but just a little, I promise.
+      Watch closely these panels: each one has its own symbol, color and sound. Your
+      mission is to keep an eye and repeat the same sequence. Have you ever played
+      "Symon Says"? Well, this is pretty similar. Let''s put your memory to the test!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 319315443712
+    m_Localized: And just like a song, you've managed to follow the rhythm to a tee.
+      It's not easy to remember a whole sequence of instructions, but it seems your
+      mind is much more awake than you thought!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 336696639488
+    m_Localized: Well done, soldier! Oh, right, my bad, we're not in the military...
+      I think. Anyway, there's a 3x3 grid in front of you. You need to find the pieces
+      scattered around the room. Everything's a bit of a mess. Looks just like your
+      room, doesn't it? Am I right? Find the pieces and put the puzzle together.
+      You need to make sure the image makes sense and that every piece fits into
+      its proper place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352941178880
+    m_Localized: You did it again! You've put every piece back in its place. Sometimes,
+      all it takes is moving a single piece in the right direction to turn what seemed
+      like chaos back into its original form. It's actually quite beautiful to see
+      the whole picture come together, isn't it?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 371027017728
+    m_Localized: This is the last door of our adventure together. In front of you
+      is a lock with several symbols, but don't go looking for the answer by guessing.
+      The clues have been scattered throughout your journey. Take a good look around,
+      piece together everything you've learned in each room, and figure out the final
+      combination. Once you unlock it, your awakening will be just on the other side.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409916604416
+    m_Localized: Well, I think it's time to say goodbye. It's almost time for you
+      to wake up, and your phone alarm will be going off soon. I want you to know
+      that I'm proud of you for completting this whole journey and, of course, I
+      hope we get to see each other again. In case I don't see you again, tell them
+      I trust you. Take this card, read it with calm, there's no rush. And remember,
+      dreams are just dreams.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

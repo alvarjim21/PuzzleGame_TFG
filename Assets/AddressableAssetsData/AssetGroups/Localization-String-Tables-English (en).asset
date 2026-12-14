@@ -15,12 +15,24 @@ MonoBehaviour:
   m_GroupName: Localization-String-Tables-English (en)
   m_GUID: eb697da2b7d83ca48a60780b22a2482e
   m_SerializeEntries:
+  - m_GUID: 0a1e12921d333a544ab68057cbdb0a7d
+    m_Address: Narrator Lines_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 514ade7048314fe47a2d756e5880e4b0
     m_Address: UIStrings_en
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-en
     - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b242c436efe9a2408019411db555f0d
+    m_Address: Notes_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 98322909374b2bf45aee234bcbcf0da3
     m_Address: CreditsStrings_en
