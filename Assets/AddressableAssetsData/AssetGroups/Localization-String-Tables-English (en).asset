@@ -20,6 +20,7 @@ MonoBehaviour:
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-en
+    - Preload
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 514ade7048314fe47a2d756e5880e4b0
     m_Address: UIStrings_en
@@ -28,11 +29,18 @@ MonoBehaviour:
     - Locale-en
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56430f5ceb29cca459eb491441cb8d4f
+    m_Address: Objective_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6b242c436efe9a2408019411db555f0d
     m_Address: Notes_en
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-en
+    - Preload
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 98322909374b2bf45aee234bcbcf0da3
     m_Address: CreditsStrings_en

@@ -1,10 +1,14 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using StarterAssets;
 
 public class PlayerInteractor : MonoBehaviour
 {
     // Referencia a la cámara
     private Camera cam;
+
+    // Referencia al gestor de estado
+    private PlayerStateManager stateManager;
 
     // Datos de interacción
     [SerializeField] private float interactionDistance = 3f;
@@ -17,16 +21,24 @@ public class PlayerInteractor : MonoBehaviour
     // Sistema para coger y soltar objetos
     private PlayerCarry playerCarry;
 
+    // 
+    private InteractableObject exclusiveTarget;
+
     private void Awake()
     {
         cam = Camera.main;
         pauseManager = FindFirstObjectByType<PauseManager>();
         playerCarry = GetComponent<PlayerCarry>();
+        stateManager = GetComponent<PlayerStateManager>();
     }
 
     private void Update()
     {
         DetectInteractables();
+
+        if (stateManager != null && stateManager.InteractionLocked)
+            return;
+
         HandleInteraction();
     }
 
@@ -70,6 +82,13 @@ public class PlayerInteractor : MonoBehaviour
         if (Keyboard.current == null || !Keyboard.current.eKey.wasPressedThisFrame)
             return;
 
+        // Si hay un objetivo exclusivo, interactuamos únicamente con él
+        if (exclusiveTarget != null)
+        {
+            exclusiveTarget.Interact(this);
+            return;
+        }
+
         // Si llevamos un objeto, E siempre lo suelta
         if (playerCarry != null && playerCarry.IsCarrying())
         {
@@ -90,5 +109,16 @@ public class PlayerInteractor : MonoBehaviour
         {
             playerCarry.PickUp(pickable);
         }
+    }
+
+    public void SetExclusiveTarget(InteractableObject target)
+    {
+        exclusiveTarget = target;
+    }
+
+    public void ClearExclusiveTarget(InteractableObject target)
+    {
+        if (exclusiveTarget == target)
+            exclusiveTarget = null;
     }
 }
