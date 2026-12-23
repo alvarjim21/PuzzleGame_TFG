@@ -18,6 +18,7 @@ public class PauseManager : MonoBehaviour
     [SerializeField] private SettingsChanger settingsChanger;
     [SerializeField] private StarterAssetsInputs starterAssetsInputs;
     [SerializeField] private FirstPersonController firstPersonController;
+    [SerializeField] private NarratorManager narratorManager;
 
     // Variable para garantizar que todo funciona correctamente
     private bool isPaused = false;
@@ -58,7 +59,8 @@ public class PauseManager : MonoBehaviour
             starterAssetsInputs.cursorLocked = false;
             lastRotation = firstPersonController.RotationSpeed;
             firstPersonController.RotationSpeed = 0;
-            pauseMenu.SetActive(true);            
+            pauseMenu.SetActive(true);
+            narratorManager.PauseNarrator();
 
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
@@ -73,6 +75,7 @@ public class PauseManager : MonoBehaviour
         starterAssetsInputs.cursorInputForLook = true;
         starterAssetsInputs.cursorLocked = true;
         firstPersonController.RotationSpeed = lastRotation;
+        narratorManager.ResumeNarrator();
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;

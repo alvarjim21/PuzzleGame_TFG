@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Narrator Lines Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: Narrator Lines
+  m_TableCollectionNameGuidString: 86a835a1e3f9bb54b8c18e512c7c77a0
+  m_Entries:
+  - m_Id: 8194555904
+    m_Key: narrator.p1.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131712614400
+    m_Key: narrator.p1.end
+    m_Metadata:
+      m_Items: []
+  - m_Id: 168047869952
+    m_Key: narrator.p2.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 180643364864
+    m_Key: narrator.p2.end
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192655851520
+    m_Key: narrator.p3.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 240206675968
+    m_Key: narrator.p3.end
+    m_Metadata:
+      m_Items: []
+  - m_Id: 286125916160
+    m_Key: narrator.p4.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 319315443712
+    m_Key: narrator.p4.end
+    m_Metadata:
+      m_Items: []
+  - m_Id: 336696639488
+    m_Key: narrator.p5.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352941178880
+    m_Key: narrator.p5.end
+    m_Metadata:
+      m_Items: []
+  - m_Id: 371027017728
+    m_Key: narrator.p6.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409916604416
+    m_Key: narrator.p6.end
+    m_Metadata:
+      m_Items: []
+  - m_Id: 509137059840
+    m_Key: narrator.start
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 67207984230170624
+  references:
+    version: 2
+    RefIds:
+    - rid: 67207984230170624
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1797278471274

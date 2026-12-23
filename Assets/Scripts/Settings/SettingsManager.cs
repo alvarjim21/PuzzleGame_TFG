@@ -91,6 +91,6 @@ public class SettingsManager : MonoBehaviour
     {
         // Cada uno de los sliders están protegidos para que nunca sea 0 ya que Mathf.Log10(0) da como resultado infinito negativo.
         float value = Mathf.Max(dataValue, 0.001f);
-        mixer.SetFloat(name, Mathf.Log10(value) * 20);
+        mixer.SetFloat(name, Mathf.Log10(value) * 27);
     }
 }

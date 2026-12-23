@@ -20,8 +20,23 @@ MonoBehaviour:
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86a835a1e3f9bb54b8c18e512c7c77a0
+    m_Address: Assets/Localization/Localization Tables/Narrator Lines Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afd3027b3352ced48903efd68ba6370c
+    m_Address: Assets/Localization/Localization Tables/Objectives Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: be5baef677f42244880c24f51b7a69eb
     m_Address: Assets/Localization/Localization Tables/UIStrings Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd26aaa853efaa040bb119585cda301a
+    m_Address: Assets/Localization/Localization Tables/Notes Shared Data.asset
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

@@ -157,6 +157,7 @@ GameObject:
   - component: {fileID: 8616685848737228376}
   - component: {fileID: 8029272783347007532}
   - component: {fileID: 3699906370657688005}
+  - component: {fileID: 866347210601163233}
   m_Layer: 8
   m_Name: PlayerCapsule
   m_TagString: Player
@@ -391,5 +392,21 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a48c9c7472ee0d84a8aad03fca413f6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  interactionDistance: 3
+  interactionLayers:
+    serializedVersion: 2
+    m_Bits: 0
+--- !u!114 &866347210601163233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8616685848737228372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1253ed3b0d8cefc47aa0d3e1a7f4e62c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 

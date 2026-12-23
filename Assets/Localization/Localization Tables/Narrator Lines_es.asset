@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Narrator Lines_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 86a835a1e3f9bb54b8c18e512c7c77a0, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 509137059840
+    m_Localized: "\xA1Hola! \xBFC\xF3mo te encuentras hoy? Veo que por fin te has
+      dormido, y eso me gusta. Bienvenido al mundo de tus sue\xF1os, s\xE9 que no
+      es la primera vez que est\xE1s aqu\xED, pero s\xE9 que tampoco has so\xF1ado
+      con algo como esto. Hoy, en esta m\xE1gica velada de viernes noche, he creado
+      una especie de escape room para mantenerte activo incluso mientras est\xE1s
+      en la cama. Divertido, \xBFverdad?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8194555904
+    m_Localized: "Te he preparado una serie de rompecabezas, no son complicados,
+      pero creo que son graciosos. Empecemos con un puzle simple: un cubo, una plataforma
+      y una puerta. A ver c\xF3mo te las ingenias. Para interactuar con el mundo,
+      puedes utilizar el bot\xF3n de interacci\xF3n configurado en tu control."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131712614400
+    m_Localized: "\xA1Bien hecho! \xBFVes como no es tan complicado divertirte incluso
+      mientras duermes? Has completado el primer puzle, si te apoyas en la plataforma,
+      se abre la puerta, y si dejas el cubo, tambi\xE9n se abre, solo ten\xEDas que
+      dejar el cubo encima de la plataforma\u2026 Y eso es justo lo que has hecho,
+      claro. \xA1Enhorabuena!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 168047869952
+    m_Localized: "De acuerdo, avancemos con el siguiente puzle. \xBFVes esas plataformas
+      que tienes delante? Y tambi\xE9n tienes una puerta. Tal vez tengas que subir
+      por esas plataformas para encontrar algo que puedas activar y abrir esa puerta.
+      Venga, \xA1yo conf\xEDo en ti! Para saltar, puedes accionar el bot\xF3n de
+      salto configurado en tu control."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 180643364864
+    m_Localized: "\xA1Muy bien! Has completado este puzle. Supongo que subirte a
+      las plataformas para activar una palanca era algo sencillito para ti. T\xFA
+      tranquilo, quiero que puedas disfrutar de estos puzles de manera que alguno
+      de ellos suponga un reto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192655851520
+    m_Localized: "Vamos a complicar un poco las cosas. \xBFC\xF3mo se te da reconocer
+      caminos y acordarte de ellos? Te he preparado un laberinto, pero no te preocupes,
+      este laberinto te indica cu\xE1l es el camino a partir de la intensidad de
+      las bombillas y el sonido de las campanas. Las luces est\xE1n siempre encendidas,
+      sin embargo, las campanas sonar\xE1n cada 10 segundos. Cuanto m\xE1s luzcan
+      las bombillas y m\xE1s alto suenen las campanas, m\xE1s cerca de la salida
+      estar\xE1s. \xA1Mucha suerte!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 240206675968
+    m_Localized: "\xA1Qu\xE9 bien! Conseguiste salir del laberinto. Al final me vas
+      a tener que decir que soy muy bondadoso y todo, \xBFeh? Intento hacer las cosas
+      bien y a mi manera, pero lo hago con toda la buena intenci\xF3n del mundo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 286125916160
+    m_Localized: "Subimos el nivel un poco, pero solo un poco, te lo prometo. F\xEDjate
+      bien en estos paneles: cada uno tiene su propio s\xEDmbolo, color y sonido.
+      Tu misi\xF3n es prestar atenci\xF3n y repetir el patr\xF3n exacto. \xBFTe suena
+      el juego de \u201CSim\xF3n dice\u201D? Pues esto es bastante parecido. \xA1Pongamos
+      a prueba tu memoria!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 319315443712
+    m_Localized: "Y como una canci\xF3n, has conseguido seguir el ritmo al pie de
+      la letra. No es f\xE1cil conseguir retener una secuencia de instrucciones,
+      pero parece que tu mente est\xE1 mucho m\xE1s despierta de lo que cre\xEDas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 336696639488
+    m_Localized: "\xA1Muy bien, soldado! Ah, s\xED, perdona, que no somos militares\u2026
+      Creo. El caso es que delante de ti se encuentra una superficie de 3x3, tienes
+      que buscar las piezas por la sala. Todo est\xE1 un poco desordenado, parece
+      tu habitaci\xF3n, \xBFa que no miento? Encuentra las piezas y forma el puzle
+      con ellas, debes conseguir que la imagen tenga sentido y todo encaje en su
+      sitio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352941178880
+    m_Localized: "\xA1Lo has vuelto a lograr! Has vuelto a poner cada pieza en su
+      lugar. A veces solo basta mover una ficha en la direcci\xF3n correcta para
+      que todo lo que parec\xEDa un caos recobre su forma original. Es hasta bonito
+      ver el cuadro completo, \xBFa que s\xED?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 371027017728
+    m_Localized: "Esta es la \xFAltima puerta de nuestra aventura juntos. Delante
+      tienes una cerradura con varios s\xEDmbolos, pero no busques la respuesta al
+      azar: las pistas han estado repartidas a tu alrededor durante este recorrido.
+      Observa el entorno, une todo lo que has aprendido en cada sala y descifra la
+      combinaci\xF3n final. Cuando la abras, el despertar estar\xE1 justo al otro
+      lado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 409916604416
+    m_Localized: "Bueno, creo que es hora de despedirnos. Est\xE1 cerca la hora de
+      despertarte, la alarma del tel\xE9fono sonar\xE1 pronto. Quiero que sepas que
+      estoy orgulloso de ti por haber completado este circuito y, por supuesto, espero
+      que nos podamos ver de nuevo en alguna ocasi\xF3n. Por si no te vuelvo a ver,
+      diles que he vuelto a creer en ti. Toma esta carta, l\xE9ela a tu ritmo, no
+      hay ning\xFAn tipo de prisa. Y recuerda, los sue\xF1os, sue\xF1os son."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

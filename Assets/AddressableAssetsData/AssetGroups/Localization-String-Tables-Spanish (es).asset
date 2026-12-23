@@ -22,11 +22,31 @@ MonoBehaviour:
     - Locale-es
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 457fd08cfa3754444888babf31fa2e2e
+    m_Address: Notes_es
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-es
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5583acc9d5256a44488bda927e9129c1
+    m_Address: Objective_es
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-es
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f2086678e9a893a49b533a2de6a4c331
     m_Address: CreditsStrings_es
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-es
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd66ac76fdd88fb4fafa5c41998a1195
+    m_Address: Narrator Lines_es
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-es
+    - Preload
     FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: db7166f62be2dd743855b40afe88e666, type: 2}

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Notes_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: fd26aaa853efaa040bb119585cda301a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 140214468608
+    m_Localized: "Todo empieza con las bases. Antes de saber hacia d\xF3nde caminar,
+      me ense\xF1aron a mantenerme. Recuerdo las tardes en casa, donde escuch\xE9
+      el sonido de la consola al encenderse por primera vez. Sin este primer punto,
+      ninguna de mis puertas se hubieran abierto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 153606881280
+    m_Localized: "A veces el camino te exige mirar hacia arriba y dar el salto, incluso
+      cuando tienes v\xE9rtigo o cuando una mala ca\xEDda puede provocar lesiones.
+      Pens\xE9 que avanzar consist\xEDa en no caer nunca, pero cada tropiezo es el
+      cimiento de un nuevo escal\xF3n para llegar m\xE1s alto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172779044864
+    m_Localized: "Hay personas que aparecen en tu vida como una luz en medio de un
+      pasillo oscuro. Cuando crees que tu camino no tiene un final, te ayudan a avanzar
+      hasta poder encontrarte de nuevo. Con que solo les guste tu sudadera puedes
+      crear v\xEDnculos perfectos. Gracias por ense\xF1arme a no rendirme, amigo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185710084096
+    m_Localized: "La amistad verdadera es una melod\xEDa que se queda grabada mientras
+      pasan los a\xF1os. Los recuerdos permanecen siempre dentro de ti, y aunque
+      los olvides, siempre habr\xE1 un peque\xF1o detalle que los active. Los momentos
+      no desaparecen cuando acaba la partida; se mantienen como pistas para seguir
+      adelante."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197483495424
+    m_Localized: "Hay v\xEDnculos que se rompen por nuestra culpa, por decisiones
+      equivocadas que dejan las piezas esparcidas por el suelo. Durante mucho tiempo
+      quise forzarlas para que volvieran a encajar como antes, hasta que entend\xED
+      que el perd\xF3n empieza por aceptar ese dolor. Quiero que sepas que mi promesa
+      sigue intacta: ser alguien mejor de lo que fui contigo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 210519392256
+    m_Localized: "Al principio cre\xEDas que este lugar era una prueba para encerrarte,
+      pero cambi\xF3 para mostrarte y recordarte qui\xE9n eres y recordar a esas
+      personas que te ayudan a avanzar en el camino. Perdona r\xE1pido, agradece
+      lento, quiere de verdad y nunca dejes que no te vean re\xEDr. Las promesas
+      lejanas no est\xE1n hechas para atarnos al pasado, sino para iluminar nuestro
+      futuro. El futuro es incierto, pero prometedor."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
