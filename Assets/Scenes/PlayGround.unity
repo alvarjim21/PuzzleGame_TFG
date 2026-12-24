@@ -558,6 +558,8 @@ MonoBehaviour:
     m_FallbackState: 0
     m_WaitForCompletion: 0
     m_LocalVariables: []
+  narratorFirstVoice: {fileID: 8300000, guid: 73965439f740c6942b27d9394f71190c, type: 3}
+  narratorSecondVoice: {fileID: 8300000, guid: df27372ca62d0cc498fbb515b17efea3, type: 3}
   references:
     version: 2
     RefIds: []
@@ -2206,6 +2208,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3699906370657688005, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+      propertyPath: narratorManager
+      value: 
+      objectReference: {fileID: 1541132265}
+    - target: {fileID: 3699906370657688005, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: interactionLayers.m_Bits
       value: 8
       objectReference: {fileID: 0}
@@ -3814,6 +3820,8 @@ MonoBehaviour:
     m_LocalVariables: []
   notePanel: {fileID: 1576537455}
   noteText: {fileID: 1515926650}
+  minNoteDuration: 5
+  charsPerSecond: 15
   onClosed:
     m_PersistentCalls:
       m_Calls:
@@ -6529,6 +6537,8 @@ MonoBehaviour:
     m_FallbackState: 0
     m_WaitForCompletion: 0
     m_LocalVariables: []
+  narratorFirstVoiceLine: {fileID: 0}
+  narratorSecondVoiceLine: {fileID: 0}
   note: {fileID: 2016778643}
   onNoteRead:
     m_PersistentCalls:
@@ -7163,6 +7173,8 @@ MonoBehaviour:
     m_LocalVariables: []
   notePanel: {fileID: 1576537455}
   noteText: {fileID: 1515926650}
+  minNoteDuration: 5
+  charsPerSecond: 15
   onClosed:
     m_PersistentCalls:
       m_Calls:
@@ -7398,6 +7410,8 @@ MonoBehaviour:
     m_FallbackState: 0
     m_WaitForCompletion: 0
     m_LocalVariables: []
+  narratorFirstVoiceLine: {fileID: 0}
+  narratorSecondVoiceLine: {fileID: 0}
   note: {fileID: 1350875967}
   onNoteRead:
     m_PersistentCalls:

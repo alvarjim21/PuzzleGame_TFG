@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Localization;
 
@@ -19,6 +20,10 @@ public class GameIntro : MonoBehaviour
     [SerializeField] private LocalizedString welcomeLine;
     [SerializeField] private LocalizedString firstPuzzleLine;
 
+    // Audios de las líneas del narrador
+    [SerializeField] private AudioClip narratorFirstVoice;
+    [SerializeField] private AudioClip narratorSecondVoice;
+
     // Comrpueba si ha acabado ya la intro
     private bool introFinished;
 
@@ -32,7 +37,7 @@ public class GameIntro : MonoBehaviour
         if (introFinished)
             return;
 
-        if (stateManager == null || welcomeLine.IsEmpty || firstPuzzleLine.IsEmpty)
+        if (stateManager == null || welcomeLine.IsEmpty || firstPuzzleLine.IsEmpty || narratorFirstVoice == null || narratorSecondVoice == null)
         {
             Debug.LogError("Faltan referencias en GameIntro.");
             return;
@@ -43,13 +48,13 @@ public class GameIntro : MonoBehaviour
         stateManager.LockInteraction();
 
         // Primera línea: narrator.start
-        narratorManager.Play(welcomeLine, OnWelcomeFinished);
+        narratorManager.Play(welcomeLine, narratorFirstVoice, OnWelcomeFinished);
     }
 
     private void OnWelcomeFinished()
     {
         // Segunda línea: narrator.p1.start
-        narratorManager.Play(firstPuzzleLine, OnIntroFinished);
+        narratorManager.Play(firstPuzzleLine, narratorSecondVoice, OnIntroFinished);
     }
 
     private void OnIntroFinished()
