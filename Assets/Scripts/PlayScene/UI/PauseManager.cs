@@ -20,9 +20,12 @@ public class PauseManager : MonoBehaviour
     [SerializeField] private FirstPersonController firstPersonController;
     [SerializeField] private NarratorManager narratorManager;
 
+    // Datos de los ajustes
+    SettingsManager Manager => SettingsManager.Instance;
+    SettingsData Data => Manager.Data;
+
     // Variable para garantizar que todo funciona correctamente
     private bool isPaused = false;
-    private float lastRotation;
 
     private void Start()
     {
@@ -37,6 +40,11 @@ public class PauseManager : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.Escape))
         {
             EnterPauseFromGameplay();
+        }
+
+        if (isPaused)
+        {
+            firstPersonController.RotationSpeed = 0;
         }
     }
 
@@ -56,8 +64,7 @@ public class PauseManager : MonoBehaviour
             Time.timeScale = 0;
             isPaused = true;
             starterAssetsInputs.cursorInputForLook = false;
-            starterAssetsInputs.cursorLocked = false;
-            lastRotation = firstPersonController.RotationSpeed;
+            starterAssetsInputs.cursorLocked = false;            
             firstPersonController.RotationSpeed = 0;
             pauseMenu.SetActive(true);
             narratorManager.PauseNarrator();
@@ -74,7 +81,7 @@ public class PauseManager : MonoBehaviour
         Time.timeScale = 1;
         starterAssetsInputs.cursorInputForLook = true;
         starterAssetsInputs.cursorLocked = true;
-        firstPersonController.RotationSpeed = lastRotation;
+        firstPersonController.RotationSpeed = Data.cameraSens;
         narratorManager.ResumeNarrator();
 
         Cursor.lockState = CursorLockMode.Locked;
