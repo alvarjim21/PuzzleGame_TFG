@@ -4,7 +4,6 @@ using UnityEngine.Localization;
 
 public class PuzzleRoom : MonoBehaviour
 {
-
     /*
         SE TRATA DE UNA SECUENCIA DE ÓRDENES QUE PUEDE TRATARSE COMO UNA MÁQUINA DE ESTADOS
         PODRÍA HACERSE CON EL PATRÓN STATE, PERO AL SER UNA SECUENCIA, SE PUEDE HACER ÚNICAMENTE CON FUNCIONES QUE SE EJECUTEN DESPUÉS DE CADA ESTADO
@@ -29,12 +28,19 @@ public class PuzzleRoom : MonoBehaviour
     // Referencia al objetivo
     [SerializeField] private ObjectiveManager objectiveManager;
 
-    // Linea correspondiente para el siguiente objetivo
+    // Referencia al PlayerCarry
+    private PlayerCarry playerCarry;
+
+    // Línea correspondiente para el siguiente objetivo
     [SerializeField] private LocalizedString objectiveLine;
 
-    // Lineas correspondientes del narrador
+    // Líneas correspondientes del narrador
     [SerializeField] private LocalizedString firstLine;
     [SerializeField] private LocalizedString secondLine;
+
+    // Audio de las líneas del narrador
+    [SerializeField] private AudioClip narratorFirstVoiceLine;
+    [SerializeField] private AudioClip narratorSecondVoiceLine;
 
     // Nota relacionada con el puzle
     [SerializeField] private GameObject note;
@@ -48,6 +54,10 @@ public class PuzzleRoom : MonoBehaviour
     private void Awake()
     {
         if (note != null) note.SetActive(false);
+
+        if (objectiveManager != null) Debug.Log("Error en PuzzleRoom: No hay referencia al ObjectiveManager.");
+
+        playerCarry = FindAnyObjectByType<PlayerCarry>();
     }
 
     // Se ejecuta al atravesar el trigger de la puerta
@@ -58,6 +68,9 @@ public class PuzzleRoom : MonoBehaviour
 
         currentState = RoomState.FirstDialogue;
 
+        // Fuerza al jugador a soltar el objeto que lleva
+        playerCarry.Drop();
+
         // Bloquea al jugador hasta finalizar
         stateManager.LockMovement();
         stateManager.LockInteraction();
@@ -66,7 +79,7 @@ public class PuzzleRoom : MonoBehaviour
         objectiveManager.ShowPanel(false);
 
         // Primera linea: narrator.pX.end
-        narratorManager.Play(firstLine, OnFirstDialogueFinished);
+        narratorManager.Play(firstLine, narratorFirstVoiceLine, OnFirstDialogueFinished);
     }
 
     // Se ejecuta al terminar el primer diálogo
@@ -108,7 +121,7 @@ public class PuzzleRoom : MonoBehaviour
         // Si hay segunda línea, la reproducimos (comprueba si es el último puzle indirectamente)
         if (!secondLine.IsEmpty)
         {
-            narratorManager.Play(secondLine, OnSecondDialogueFinished);
+            narratorManager.Play(secondLine, narratorSecondVoiceLine, OnSecondDialogueFinished);
         }
         else
         {

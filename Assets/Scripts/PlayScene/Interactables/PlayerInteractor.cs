@@ -1,14 +1,20 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using StarterAssets;
 
 public class PlayerInteractor : MonoBehaviour
 {
     // Referencia a la cámara
     private Camera cam;
 
+    // Datos de los ajustes
+    SettingsManager Manager => SettingsManager.Instance;
+    SettingsData Data => Manager.Data;
+
     // Referencia al gestor de estado
     private PlayerStateManager stateManager;
+
+    // Referencia al narrador
+    [SerializeField] private NarratorManager narratorManager;
 
     // Datos de interacción
     [SerializeField] private float interactionDistance = 3f;
@@ -21,8 +27,17 @@ public class PlayerInteractor : MonoBehaviour
     // Sistema para coger y soltar objetos
     private PlayerCarry playerCarry;
 
-    // 
+    // Se activa si hay una nota activa en pantalla
     private InteractableObject exclusiveTarget;
+
+    // Tiempo necesario para activar una palanca
+    [SerializeField] private float holdDuration = 1.0f;
+
+    // Tiempo que llevamos manteniendo una tecla
+    private float holdTime;
+
+    // Comprueba si hemos activado la interacción
+    private bool interactionPerformed;
 
     private void Awake()
     {
@@ -30,15 +45,14 @@ public class PlayerInteractor : MonoBehaviour
         pauseManager = FindFirstObjectByType<PauseManager>();
         playerCarry = GetComponent<PlayerCarry>();
         stateManager = GetComponent<PlayerStateManager>();
+
+        if (playerCarry == null)
+            Debug.LogError("Falta PlayerCarry en el jugador.");
     }
 
     private void Update()
     {
         DetectInteractables();
-
-        if (stateManager != null && stateManager.InteractionLocked)
-            return;
-
         HandleInteraction();
     }
 
@@ -79,28 +93,98 @@ public class PlayerInteractor : MonoBehaviour
         if (pauseManager != null && pauseManager.IsPaused())
             return;
 
-        if (Keyboard.current == null || !Keyboard.current.eKey.wasPressedThisFrame)
+        if (Keyboard.current == null)
             return;
 
-        // Si hay un objetivo exclusivo, interactuamos únicamente con él
+        // Comprobación para saber si hay que mantener o pulsar
+        bool pressed = Keyboard.current.eKey.wasPressedThisFrame;
+        bool held = Keyboard.current.eKey.isPressed;
+        bool released = Keyboard.current.eKey.wasReleasedThisFrame;
+
+        bool maintain = Data.interactionType == 1;
+
+        bool interactionLocked = stateManager != null &&
+                                 stateManager.InteractionLocked;
+
+        // Si hay una nota abierta, cerramos con una pulsación
         if (exclusiveTarget != null)
         {
-            exclusiveTarget.Interact(this);
+            if (!interactionLocked && pressed)
+                exclusiveTarget.Interact(this);
+
             return;
         }
 
-        // Si llevamos un objeto, E siempre lo suelta
-        if (playerCarry != null && playerCarry.IsCarrying())
+        // Permitir saltar la narración aunque la interacción esté bloqueada
+        if (interactionLocked || (target == null && !playerCarry.IsCarrying()))
         {
-            playerCarry.Drop();
+            holdTime = 0f;
+            interactionPerformed = false;
+
+            if (pressed &&
+                !Data.notifications &&
+                narratorManager != null &&
+                narratorManager.IsPlaying)
+            {
+                narratorManager.NextLine();
+            }
+
             return;
         }
 
-        // Si no llevamos nada, interactuamos con el objetivo
-        if (target != null)
+        // Si llevamos un objeto
+        if (playerCarry.IsCarrying())
         {
+            if ((!maintain && pressed) || (maintain && released))
+                playerCarry.Drop();
+
+            return;
+        }
+
+        // Modo tocar
+        if (!maintain)
+        {
+            if (pressed)
+                target.Interact(this);
+
+            return;
+        }
+
+        // Coger objetos en el modo Mantener
+        if (target is PickableObject)
+        {
+            if (pressed)
+                target.Interact(this);
+
+            return;
+        }
+
+        // Accionar palancas en el modo Mantener
+        if (target is Lever)
+        {
+            if (held && !interactionPerformed)
+            {
+                holdTime += Time.deltaTime;
+
+                if (holdTime >= holdDuration)
+                {
+                    interactionPerformed = true;
+                    target.Interact(this);
+                }
+            }
+
+            if (!held)
+            {
+                holdTime = 0f;
+                interactionPerformed = false;
+            }
+
+            return;
+        }
+
+        // Resto de objetos interactuables
+        if (pressed)
             target.Interact(this);
-        }
     }
 
     public void TryPickUp(PickableObject pickable)
