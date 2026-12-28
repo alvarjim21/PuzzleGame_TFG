@@ -113,7 +113,7 @@ public class NarratorManager : MonoBehaviour
         }
 
         // Comprueba si hay que mostrar los subtítulos
-        bool hasAudio = narratorVoiceLine != null && audioClip != null;
+        bool hasAudio = narratorVoiceLine != null && audioClip != null && Data.narratorVolume > 0.02f;
 
         showingSubtitles = Manager == null || Data.subtitles || !hasAudio;
 
