@@ -304,6 +304,30 @@ MonoBehaviour:
   OnActivated:
     m_PersistentCalls:
       m_Calls: []
+  OnDeactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  activatedSubtitle:
+    m_TableReference:
+      m_TableCollectionName: GUID:7913e48454c597246b31be9dfd93e226
+    m_TableEntryReference:
+      m_KeyId: 979465338880
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  deactivatedSubtitle:
+    m_TableReference:
+      m_TableCollectionName: GUID:7913e48454c597246b31be9dfd93e226
+    m_TableEntryReference:
+      m_KeyId: 1180926148608
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []
 --- !u!82 &4762605112179893934
 AudioSource:
   m_ObjectHideFlags: 0

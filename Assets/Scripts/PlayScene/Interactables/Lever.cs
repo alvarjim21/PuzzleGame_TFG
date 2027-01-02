@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Localization;
 
 public class Lever : InteractableObject
 {
@@ -18,6 +19,10 @@ public class Lever : InteractableObject
     public UnityEvent OnActivated;
     public UnityEvent OnDeactivated;
 
+    // Subtitulos de los sonidos
+    private SFXSubtitleManager sfxManager;
+    [SerializeField] private LocalizedString activatedSubtitle;
+    [SerializeField] private LocalizedString deactivatedSubtitle;
 
     private void Awake()
     {
@@ -27,6 +32,8 @@ public class Lever : InteractableObject
 
     private void Start()
     {
+        sfxManager = FindFirstObjectByType<SFXSubtitleManager>();
+
         isOn = false;
         SetAngle(offAngle);
     }
@@ -37,11 +44,13 @@ public class Lever : InteractableObject
         if(isOn)
         {
             SetAngle(onAngle);
+            if (sfxManager != null) sfxManager.ShowSubtitle(activatedSubtitle);
             OnActivated?.Invoke();
         } 
         else 
         {
             SetAngle(offAngle);
+            if (sfxManager != null) sfxManager.ShowSubtitle(deactivatedSubtitle);
             OnDeactivated?.Invoke();
         }
 

@@ -35,6 +35,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-es
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cae850c66c07daf4da8d7c49912e57f8
+    m_Address: SFX_Subtitles_es
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-es
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f2086678e9a893a49b533a2de6a4c331
     m_Address: CreditsStrings_es
     m_ReadOnly: 1

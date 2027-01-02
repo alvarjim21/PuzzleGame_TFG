@@ -1,7 +1,7 @@
-
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Localization;
 
 public class PressurePlate : MonoBehaviour
 {
@@ -19,6 +19,17 @@ public class PressurePlate : MonoBehaviour
     [SerializeField] private AudioSource source;
     [SerializeField] private AudioClip clipActivated;
     [SerializeField] private AudioClip clipDeactivated;
+
+    // Subtitulos de los sonidos
+    private SFXSubtitleManager sfxManager;
+    [SerializeField] private LocalizedString activatedSubtitle;
+    [SerializeField] private LocalizedString deactivatedSubtitle;
+
+    private void Start()
+    {
+        sfxManager = FindFirstObjectByType<SFXSubtitleManager>();
+    }
+
 
     private void FixedUpdate()
     {
@@ -65,6 +76,7 @@ public class PressurePlate : MonoBehaviour
         {            
             source.clip = clipActivated;
             source.Play();
+            if (sfxManager != null) sfxManager.ShowSubtitle(activatedSubtitle);
             onPressed?.Invoke();
             Debug.Log("Placa pulsada");
         }
@@ -72,6 +84,7 @@ public class PressurePlate : MonoBehaviour
         {
             source.clip = clipDeactivated;
             source.Play();
+            if(sfxManager != null) sfxManager.ShowSubtitle(deactivatedSubtitle);
             onReleased?.Invoke();
             Debug.Log("Placa liberada");
         }

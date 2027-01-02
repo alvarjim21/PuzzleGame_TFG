@@ -252,11 +252,9 @@ public class NarratorManager : MonoBehaviour
         currentLocalizedLine = null;
         showingSubtitles = false;
 
-        if (narratorVoiceLine != null)
-            narratorVoiceLine.Stop();
+        if (narratorVoiceLine != null) narratorVoiceLine.Stop();
 
-        if (narratorPanel != null)
-            narratorPanel.SetActive(false);
+        if (narratorPanel != null) narratorPanel.SetActive(false);
 
         waitingForInput = false;
         isPaused = false;
